@@ -1,8 +1,8 @@
 # Django + Postgres + Railway
-
-Created: 2026-10-06
-Updated: 2026-12-01
-Status: WIP
+  
+Created: 2026-10-06  
+Updated: 2026-12-01  
+Status: WIP  
 
 A starter setup guide for website development projects using the Django framework with PostgreSQL as the database backend on MacOS, and with deployment to Railway.
 
@@ -17,24 +17,24 @@ A starter setup guide for website development projects using the Django framewor
 
 ## Setup guide
 ### Once per machine
-- [ ] **Install Python and pip
-- [ ] **Install [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/install.html)
+- [ ] **Install Python and pip**
+- [ ] **Install [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/install.html)**
     - terminal command: `pip install virtualenvwrapper`  
     - for creating and managing virtual environments
 
 ### Once per project  
-- [ ] **Create a new virtual environment for the project
+- [ ] **Create a new virtual environment for the project**
 	- terminal command: `mkvirtualenv project_env`
 	- Activate this virtual env whenever working on this project: `workon project_env`
 	- All subsequent installs for this project should be done in this virtual env.
-- [ ] **Install Django
+- [ ] **Install Django**
 	- terminal command: `python -m pip install Django`
-- [ ] **Create a new Django project
+- [ ] **Create a new Django project**
 	- terminal command: `django-admin startproject config my_project_folder`
 		- This will create a `my_project_folder` folder that will contain a `config` folder and `manage.py` at the same level.
 	    - Both `my_project` and `config` can be named anything in that terminal command, but it's convenient to use the `cofig` name, because that's where the main configuration settings for this Django project will be in.
 	    - Alternatively, the terminal command `django-admin startproject my_project` can be used to start a Django project. It does the same thing as the above, except both the `my_project_folder` and the `config` folders will be named `my_project`, and they'll be nested. 
-- [ ] **Test the new Django project with a Hello-world page
+- [ ] **Test the new Django project with a Hello-world page**
 	- `cd` into `my_project_folder`
   - [ ] Create a Django app within the new Django project
     - Django apps are like functionality modules that live inside the Django project folder. A Django project can have multiple Django apps. A Django app can be copied into other Django projects.
@@ -68,7 +68,7 @@ A starter setup guide for website development projects using the Django framewor
   - [ ] open the hello-world page in the broswer
     - go to http://localhost:8000/my_django_app/ 
     - If it shows the hello-world message, then success! 
-- [ ] **Set up the git repos for this project
+- [ ] **Set up the git repos for this project**
 	- in `my_project_folder`, initialize a local repo
 		- terminal command: `git init`
 	- go to github and create a remote repo for this project. 
@@ -76,7 +76,7 @@ A starter setup guide for website development projects using the Django framewor
 	- configure the local repo to point to the remote repo
 		 - use ssh. Or don't.
 	- to test, do an initial git commit and push to github
-- [ ] **Install, set up and connect Postgres
+- [ ] **Install, set up and connect Postgres**
 	- Install Postgres using Homebrew
 		- terminal command: `brew install postgresql`
 			- this will install the latest stable Postgres, probably.
